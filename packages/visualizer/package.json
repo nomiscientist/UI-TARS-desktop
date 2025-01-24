@@ -31,11 +31,11 @@
     }
   },
   "scripts": {
-    "dev": "npm run mock && npx npm-watch mock",
+    "dev": "node init && npm run mock && npx npm-watch mock",
     "mock": "modern build && tsx scripts/dev-html.ts",
     "prepare": "npm run build",
-    "build": "modern build && npx tsx scripts/build-html.ts",
-    "build:watch": "modern build -w",
+    "build": "node init && modern build && npx tsx scripts/build-html.ts",
+    "build:watch": "node init && modern build -w",
     "serve": "http-server ./dist/ -p 3000",
     "new": "modern new",
     "upgrade": "modern upgrade",

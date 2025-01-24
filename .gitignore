@@ -4,6 +4,6 @@ out
 .DS_Store
 *.log*
 .eslintcache
-.env
 test-results/
 coverage/
+config.bat

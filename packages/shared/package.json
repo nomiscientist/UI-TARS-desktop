@@ -26,8 +26,8 @@
   },
   "scripts": {
     "prepare": "npm run build",
-    "dev": "tsup --watch",
-    "build": "tsup",
+    "dev": "node init && tsup --watch",
+    "build": "node init && tsup",
     "prepack": "npm run build"
   },
   "keywords": [

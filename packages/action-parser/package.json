@@ -12,9 +12,9 @@
   "module": "./dist/index.mjs",
   "types": "./dist/index.d.ts",
   "scripts": {
-    "dev": "tsup --watch",
+    "dev": "node init && tsup --watch",
     "prepare": "npm run build",
-    "build": "tsup",
+    "build": "node init && tsup",
     "test": "vitest",
     "prepack": "npm run build"
   },
